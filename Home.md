@@ -1,21 +1,60 @@
-[![Build Status](https://travis-ci.com/DiscipleTools/disciple-tools-one-page-extension.svg?branch=master)](https://travis-ci.com/DiscipleTools/disciple-tools-one-page-extension)
+[![Build Status](https://travis-ci.com/DiscipleTools/disciple-tools-one-page-template.svg?branch=master)](https://travis-ci.com/DiscipleTools/disciple-tools-one-page-template)
 
-# Disciple Tools - One Page Extension
-This project is similar to the full plugin starter template, but it is intended for small modifications that don't require languages, rest, and other features provided by the full starter plugin.
+# Disciple Tools - One Page Template
 
-## What is Included
-1. Starter filter for Disciple Tools and REST load.
-1. Starter admin DT extension page.
-1. Starter version control.
-1. Starter plugin extension links.
-1. Starter registration hooks.
-1. Starter deactivation hooks.
+Create a quick administrative tool to extend Disciple.Tools with this simple plugin template.
 
+## Purpose
 
-## Setup Instructions
+This project is similar to the full plugin starter template, but it is intended for
+small modifications that don't require languages, rest, and other features provided by
+the full starter plugin.
 
-Refactor and rename these strings:
-- One Page Extension
-- Admin Page
-- Admin_Page
-- admin_page
+## Includes
+
+- Starter filter for Disciple Tools and REST load.
+- Starter admin DT extension page.
+- Starter version control.
+- Starter plugin extension links.
+- Starter registration hooks.
+- Starter deactivation hooks.
+- Starter version control JSON.
+- Starter code quality composer setup.
+- Starter Travis CI tests.
+- Starter SECURITY, CODE_OF_CONDUCT
+
+## Key Project File
+
+```
+disciple-tools-one-page-template.php
+```
+
+## Setup Steps
+
+Step 1: Refactor and rename these strings:
+
+1. `One Page Template`
+1. `Admin Page`
+1. `Admin_Page`
+1. `admin_page`
+
+Setup 2: Setup code quality testing
+
+| Action | Command Line |
+| --- | --- |
+| 1. Install Composer, command line tool. | `$ composer install` |
+| 2. Run PHPCS Auto Correct. | `$ vendor/bin/phpcbf` |
+| 3. Run PHPCS full list. | `$ vendor/bin/phpcs` |
+
+## Contribution
+
+Contributions welcome. You can report issues and bugs in the
+[Issues](https://github.com/DiscipleTools/disciple-tools-starter-plugin-template/issues) section of the repo. You can present ideas
+in the [Discussions](https://github.com/DiscipleTools/disciple-tools-starter-plugin-template/discussions) section of the repo. And
+code contributions are welcome using the [Pull Request](https://github.com/DiscipleTools/disciple-tools-starter-plugin-template/pulls)
+system for git. For a more details on contribution see the
+[contribution guidelines](https://github.com/DiscipleTools/disciple-tools-starter-plugin-template/blob/master/CONTRIBUTING.md).
+
+## Screenshots
+
+![spinner](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-one-page-template/master/screenshot.png)
